@@ -1,6 +1,6 @@
 # Dev error backlog (auto-refreshed)
 
-Last probe: **2026-12-17 23:41 UTC**  
+Last probe: **2026-12-18 02:45 UTC**  
 Target: `https://gamer-circle-api.onrender.com`  
 Health version field: `The read operation timed out`  
 Summary: **10 FAIL** · 1 OK · 4 auth-gated
@@ -10,7 +10,7 @@ Summary: **10 FAIL** · 1 OK · 4 auth-gated
 | # | Code | Method | Path | Message | Likely fix |
 |---|------|--------|------|---------|------------|
 | 1 | 0 | `GET` | `/health` | The read operation timed out | Network / cold start — retry |
-| 2 | 500 | `GET` | `/api/v1/home` | An unexpected error occurred | Investigate response + recent sit deploy |
+| 2 | 0 | `GET` | `/api/v1/home` | The read operation timed out | Network / cold start — retry |
 | 3 | 500 | `GET` | `/api/v1/reels/feed?page=1&limit=1` | An unexpected error occurred | Deploy soft-fail feed; run alembic for reels tables |
 | 4 | 500 | `GET` | `/api/v1/geo/nearby-parlors?lat=28.6139&lng=77.209&radius_km=30` | An unexpected error occurred | Investigate response + recent sit deploy |
 | 5 | 500 | `GET` | `/api/v1/search?q=vr&limit=5` | An unexpected error occurred | Investigate response + recent sit deploy |
