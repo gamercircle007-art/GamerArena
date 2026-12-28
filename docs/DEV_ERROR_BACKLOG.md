@@ -1,6 +1,6 @@
 # Dev error backlog (auto-refreshed)
 
-Last probe: **2026-12-28 06:58 UTC**  
+Last probe: **2026-12-28 17:32 UTC**  
 Target: `https://gamer-circle-api.onrender.com`  
 Health version field: `The read operation timed out`  
 Summary: **11 FAIL** · 0 OK · 4 auth-gated
@@ -12,10 +12,10 @@ Summary: **11 FAIL** · 0 OK · 4 auth-gated
 | 1 | 0 | `GET` | `/health` | The read operation timed out | Network / cold start — retry |
 | 2 | 0 | `GET` | `/api/v1/home` | The read operation timed out | Network / cold start — retry |
 | 3 | 0 | `GET` | `/api/v1/feed/ranked` | The read operation timed out | Network / cold start — retry |
-| 4 | 500 | `GET` | `/api/v1/reels/feed?page=1&limit=1` | An unexpected error occurred | Deploy soft-fail feed; run alembic for reels tables |
-| 5 | 500 | `GET` | `/api/v1/geo/nearby-parlors?lat=28.6139&lng=77.209&radius_km=30` | An unexpected error occurred | Investigate response + recent sit deploy |
-| 6 | 500 | `GET` | `/api/v1/search?q=vr&limit=5` | An unexpected error occurred | Investigate response + recent sit deploy |
-| 7 | 404 | `GET` | `/api/v1/search/smart?q=vr&limit=5` | Not Found | Deploy /search/smart alias; app falls back to /search |
+| 4 | 0 | `GET` | `/api/v1/reels/feed?page=1&limit=1` | The read operation timed out | Network / cold start — retry |
+| 5 | 0 | `GET` | `/api/v1/geo/nearby-parlors?lat=28.6139&lng=77.209&radius_km=30` | The read operation timed out | Network / cold start — retry |
+| 6 | 0 | `GET` | `/api/v1/search?q=vr&limit=5` | The read operation timed out | Network / cold start — retry |
+| 7 | 0 | `GET` | `/api/v1/search/smart?q=vr&limit=5` | The read operation timed out | Network / cold start — retry |
 | 8 | 404 | `GET` | `/api/v1/discovery/centres?lat=28.6139&lng=77.209&radius_km=20` | Not Found | Redeploy sit (discovery router missing on live) |
 | 9 | 500 | `GET` | `/api/v1/parlors/316a4e1c-2882-4ee1-87f6-e007e042798d/availability?date=2026-08-10&station_type=PC` | An unexpected error occurred | Investigate response + recent sit deploy |
 | 10 | 404 | `GET` | `/api/v1/clubs/316a4e1c-2882-4ee1-87f6-e007e042798d/availability?date=2026-08-10&station_type=PC` | Not Found | Redeploy sit OR client uses /parlors (compat interceptor) |
