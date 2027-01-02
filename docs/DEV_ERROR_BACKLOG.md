@@ -1,6 +1,6 @@
 # Dev error backlog (auto-refreshed)
 
-Last probe: **2027-01-02 02:44 UTC**  
+Last probe: **2027-01-02 09:37 UTC**  
 Target: `https://gamer-circle-api.onrender.com`  
 Health version field: `The read operation timed out`  
 Summary: **10 FAIL** · 1 OK · 4 auth-gated
